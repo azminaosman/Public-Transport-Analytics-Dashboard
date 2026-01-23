@@ -15,54 +15,57 @@ The goal is to transform complex operational data into **clear, actionable insig
 
 ---
 
-## 📊 Data Used
+## 📂 Dataset
 
 This analysis integrates multiple real-world operational datasets to provide a holistic view of the bus network:
 
-- **Accident records** (time, location, causes, driver involvement)  
-- **Customer feedback and complaint data**  
-- **Bus route and bus stop information**  
-- **Route distance and bus stop spacing data**
+- **Accident Records:** Incident data including time, location, causes, and driver involvement  
+- **Customer Feedback (CFMS):** Categorized passenger complaints and feedback sources  
+- **Bus Route & Stop Data:** Geographic and structural data covering **351 routes** and **9,606 bus stops**
 
 By combining these datasets, the project captures the intersection of **safety, operations, and customer experience**.
 
 ---
 
-## 🔍 Key Insights
+## 📊 Data Visualization Techniques
 
-- Certain routes showed both **high accident rates and high complaint volumes**, making them priority areas for intervention  
-- Accidents occurred most frequently during **weekday operating hours**, especially during morning and afternoon peak periods  
-- **High bus stop density and uneven stop spacing** were linked to congestion, delays, and increased safety risks  
-- Passenger complaints were largely related to **staff behaviour and bus frequency**, with noticeable weekday and seasonal patterns  
-
-These insights reveal a strong relationship between **route design, operational performance, and passenger satisfaction**.
-
----
-
-## 📈 Solution Approach
-
-Interactive dashboards were developed using **Tableau** to enable:
-
-- Visual comparison of accident and complaint trends across routes  
-- Identification of peak accident periods and high-risk locations  
-- Exploration of complaint categories and potential root causes  
-- Rapid pattern recognition using maps, charts, and color-coded indicators  
-
-The dashboards follow established **visual analytics and dashboard design principles**, ensuring clarity, simplicity, and ease of interpretation.
+- **Color Encoding:** Highlight accident frequency by day and route for quick recognition of hotspots  
+- **Size Variation:** Point sizes scaled to represent volume of accidents or complaints  
+- **Maps & Geospatial Visualization:** Display high-risk routes and bus stops geographically  
+- **Charts & Graphs:** Line charts for trends over time, bar charts for ranking routes and drivers  
+- **Gestalt Principles:**  
+  - *Figure and Ground* to emphasize key routes  
+  - *Proximity* to group related safety and complaint metrics  
+- **Dashboards:** Integrated views combining multiple charts for interactive exploration of patterns  
 
 ---
 
-## 💡 Recommendations
+## 🔍 Findings
 
-Based on the findings, the project proposes:
+- **High-Risk Routes:**  
+  Route 450 (Kajang–Kuala Lumpur) emerged as a major accident hotspot, largely due to high bus stop density (52 stops over 27.9 km).
 
-- Optimizing route design and bus stop spacing on high-risk routes  
-- Strengthening driver training and safety measures during peak risk periods  
-- Improving bus frequency and customer service practices on routes with high complaint volumes  
-- Continuously monitoring performance using data to support proactive improvements  
+- **Peak Accident Periods:**  
+  Accidents occurred most frequently during weekday commute hours (08:00–10:00 and around 16:00), with vehicle collisions as the dominant cause.
+
+- **Customer Experience Issues:**  
+  The majority of complaints were related to staff behavior and bus frequency, with noticeable peaks in March and September.
 
 ---
 
-## 🧠 Why This Project Matters
+## 💡Strategic Recommendations
 
-This project demonstrates how **data visualization can transform raw operational data into actionable insights**. By integrating accident and complaint data into a single analytical view, stakeholders gain a clearer understanding of system-wide challenges and can prioritize interventions that enhance **passenger safety, service quality, and operational efficiency**.
+- **Route Optimization:**  
+  Standardize bus stop spacing on high-risk routes to reduce congestion and improve safety.
+
+- **Safety Interventions:**  
+  Implement targeted driver training for high-incident drivers and enhance road signage in accident-prone areas.
+
+- **Service Improvements:**  
+  Increase bus frequency during peak periods and strengthen staff training programs to improve customer service quality.
+
+---
+
+## 🗒️ Conclusion
+
+This project demonstrates how integrated data analysis and visualization can transform raw operational data into actionable insights. By combining accident records, route design data, and customer feedback, stakeholders gain a clearer understanding of system-wide challenges and can prioritize interventions that enhance passenger safety, operational efficiency, and service quality.
