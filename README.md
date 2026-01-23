@@ -11,8 +11,7 @@ The goal is to transform complex operational data into **clear, actionable insig
 
 - Identify high-risk bus routes and bus stops  
 - Understand patterns and contributing factors behind bus accidents  
-- Analyze passenger complaints to uncover service quality issues  
-- Enable data-driven decision-making through visual analytics  
+- Analyze passenger complaints to uncover service quality issues   
 
 ---
 
