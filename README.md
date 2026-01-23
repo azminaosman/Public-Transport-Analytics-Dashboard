@@ -42,7 +42,7 @@ By combining these datasets, the project captures the intersection of **safety, 
 
 ## 🔍 Findings
 
-**Explore the full interactive dashboard in Power BI:**  
+**Explore the full interactive dashboard in Tableau:**  
 [View Dashboard](https://public.tableau.com/app/profile/nur.azmina.osman/viz/shared/8GDNWN4RS)
 
 **1. High-Risk Routes:** Route 450 (Kajang–Kuala Lumpur) emerged as a major accident hotspot, largely due to high bus stop density (52 stops over 27.9 km).
@@ -53,13 +53,13 @@ By combining these datasets, the project captures the intersection of **safety, 
 
 **2. Peak Accident Periods:** Accidents occurred most frequently during weekday commute hours (08:00–10:00 and around 16:00), with vehicle collisions as the dominant cause.
 <p align="center">
-  <img src="images/accident-analysis.pngg" width="550">
+  <img src="images/accident-analysis.png" width="550">
 </p>
 
 
 **3. Customer Experience Issues:** The majority of complaints were related to staff behavior and bus frequency, with noticeable peaks in March and September.
  <p align="center">
-  <img src="images/accident-analysis.pngg" width="550">
+  <img src="images/complaint-analysis.png" width="550">
 </p>
 
 ---
